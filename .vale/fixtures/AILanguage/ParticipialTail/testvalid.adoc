@@ -7,3 +7,4 @@ Segmented networking provides isolation between operations, administration and m
 The ports continue transmitting timing to downstream devices, signaling a degraded but usable clock quality.
 The controller restarts the pod, ensuring that the service remains available.
 The status field is updated, reflecting the current state of the pod.
+The `oc adm cordon` command updates the node, marking it as unschedulable.
