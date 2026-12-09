@@ -19,3 +19,11 @@ The request failed.
 This means that existing clients must request a new token.
 
 The controller creates a route, enabling clients to reach the service.
+
+Rather than editing the file directly, use the `oc patch` command.
+
+The image is not publicly available.
+
+The gateway serves as the entry point for external traffic.
+
+The controller restarts the pod, ensuring that the service remains available.

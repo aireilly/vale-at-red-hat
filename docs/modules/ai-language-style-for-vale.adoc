@@ -29,6 +29,12 @@ All rules use the `warning` alert level.
 |`RhetoricalFraming`
 |Rhetorical introductions that delay a technical fact or behavior
 
+|`SignificanceInflation`
+|Inflated claims about the significance of a subject, such as _a testament to_ or _a pivotal role_
+
+|`SourceHedging`
+|Disclaimers about source availability, such as _not widely documented_ or _based on available information_
+
 |`SummaryBeat`
 |Formulaic concluding statements that repeat earlier information
 
@@ -41,6 +47,17 @@ All rules use the `warning` alert level.
 
 The style does not check general vocabulary, punctuation, capitalization, sentence length, emoji, or typography.
 The `RedHat` style provides the applicable general documentation rules.
+
+The Wikipedia _Signs of AI writing_ page classifies some signs as historical indicators, which are less common in newer models.
+The `Narrative` and `SummaryBeat` rules match signs that the page dates to older models.
+These rules remain in the style because the patterns are filler in technical documentation, whatever their source.
+
+The style excludes the following signs from the Wikipedia page:
+
+* Em dash overuse, which the page classifies as a historical indicator. The `RedHat.EmDash` rule covers em dash usage.
+* High density of "AI vocabulary" words. An existence rule cannot measure density.
+* Words such as _Additionally_ and _Notably_ at the start of sentences, and formal prose. The page lists these signs as ineffective indicators.
+* The _Y rather than X_ construction, because procedures use it to describe real options.
 
 == Rule acceptance criteria
 
@@ -91,7 +108,7 @@ The xref:contributor-guide.adoc#vale-at-red-hat-repository[Vale at Red Hat repos
 
 The rules draw on the following catalogs of AI-assisted writing patterns:
 
-* Wikipedia WikiProject AI Cleanup, link:https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing[_Signs of AI writing_]
+* Wikipedia WikiProject AI Cleanup, link:https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing[_Signs of AI writing_]. The rule links and patterns follow link:https://en.wikipedia.org/w/index.php?title=Wikipedia:Signs_of_AI_writing&oldid=1390338269[revision 1390338269] of 8 December 2026.
 * Bradley Emi, link:https://www.pangram.com/blog/comprehensive-guide-to-spotting-ai-writing-patterns[_Comprehensive Guide to Spotting AI Writing Patterns_]
 * Christian Miles, link:https://ammil.industries/signs-of-ai-writing-a-vale-ruleset/[_Signs of AI writing: a Vale ruleset_], and the accompanying link:https://github.com/ammil-industries/vale-signs-of-ai-writing[Vale style]
 

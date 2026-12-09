@@ -3,10 +3,13 @@
 # `not only ... but also` is not listed. Human-written Red Hat documentation
 # uses it for precise requirements, for example "you must specify not only the
 # new thumbprint, but also the current thumbprints".
+# `rather than` is not listed. Wikipedia lists "Y rather than X" as a recent
+# sign, but procedures use it for real alternatives, for example "Rather than
+# editing the file directly, use the `oc patch` command".
 extends: existence
 message: "Avoid contrastive framing ('%s'). State the technical behavior directly."
 level: warning
-link: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+link: https://en.wikipedia.org/wiki/WP:AIPARALLEL
 ignorecase: true
 raw:
-  - '(?:\bnot (?:just|merely|simply)\b[^.!?;]{1,80}?,?\s+but(?: also)?\b|\b(?:this|it) is(?:n[''’]?t| not) about\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is) about\b|\bmore than (?:just|simply|merely)\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is)\b)'
+  - '(?:\bnot (?:just|merely|simply)\b[^.!?;]{1,80}?,?\s+but(?: also)?\b|\b(?:this|it) is(?:n[''’]?t| not) about\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is) about\b|\bmore than (?:just|simply|merely)\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is)\b|\b(?:is|are|does|do)(?:n[''’]t| not) (?:just|merely|simply)\b[^.!?;]{1,80}?(?:[;—–]|--)\W{0,3}(?:it|they|this)\b)'

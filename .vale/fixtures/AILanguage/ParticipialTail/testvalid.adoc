@@ -5,3 +5,5 @@ The controller creates a route, enabling clients to reach the service.
 The policy allows access, helping administrators manage the cluster.
 Segmented networking provides isolation between operations, administration and maintenance (OAM), signaling, and storage traffic.
 The ports continue transmitting timing to downstream devices, signaling a degraded but usable clock quality.
+The controller restarts the pod, ensuring that the service remains available.
+The status field is updated, reflecting the current state of the pod.

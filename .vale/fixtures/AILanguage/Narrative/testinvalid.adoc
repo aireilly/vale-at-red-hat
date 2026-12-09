@@ -9,3 +9,6 @@ Needless to say, the cluster must have enough capacity.
 
 //vale-fixture
 We should remember the certificate expiration date.
+
+//vale-fixture
+It's important to remember that the token expires after 24 hours.
