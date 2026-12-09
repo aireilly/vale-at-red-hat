@@ -5,5 +5,8 @@ message: "Avoid an unverifiable attribution ('%s'). Name and cite the source, or
 level: warning
 link: https://en.wikipedia.org/wiki/WP:AIWEASEL
 ignorecase: true
-raw:
-  - '(?:\b(?:studies|research|reports|data|surveys|analysts|experts|sources|industry reports?)\s+(?:show|shows|suggest|suggests|indicate|indicates|say|says|argue|argues)\b|\bit is (?:widely|generally|often|commonly) (?:believed|regarded|considered|acknowledged|thought|seen as|viewed as)\b|\baccording to (?:some|many|reports|sources)\b|\b(?:some |many )?(?:observers|critics|commentators|scholars) (?:have )?(?:argue|argued|note|noted|cite|cited|say|said|suggest|suggested)\b)'
+tokens:
+  - (?:studies|research|reports|data|surveys|analysts|experts|sources|industry reports?)\s+(?:show|shows|suggest|suggests|indicate|indicates|say|says|argue|argues)
+  - it is (?:widely|generally|often|commonly) (?:believed|regarded|considered|acknowledged|thought|seen as|viewed as)
+  - according to (?:some|many|reports|sources)
+  - (?:some |many )?(?:observers|critics|commentators|scholars) (?:have )?(?:argue|argued|note|noted|cite|cited|say|said|suggest|suggested)

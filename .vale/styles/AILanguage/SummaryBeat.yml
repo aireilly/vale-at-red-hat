@@ -8,5 +8,11 @@ message: "Avoid a formulaic summary beat ('%s'). End with the last technical poi
 level: warning
 link: https://en.wikipedia.org/wiki/WP:CONCLUSION
 ignorecase: true
-raw:
-  - '(?:\b(?:in conclusion|to sum(?: it)? up|all in all|at the end of the day|the bottom line)\b|\bthe (?:key )?takeaway (?:here )?is\b|\bthat[''’]s (?:the|what) (?:whole )?point\b)'
+tokens:
+  - in conclusion
+  - 'to sum(?: it)? up'
+  - all in all
+  - at the end of the day
+  - the bottom line
+  - the (?:key )?takeaway (?:here )?is
+  - 'that[''’]s (?:the|what) (?:whole )?point'

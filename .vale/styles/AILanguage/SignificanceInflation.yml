@@ -8,5 +8,12 @@ message: "Avoid an inflated significance claim ('%s'). State the specific fact o
 level: warning
 link: https://en.wikipedia.org/wiki/WP:AILEGACY
 ignorecase: true
-raw:
-  - '(?:\b(?:is|stands as|serves as) a testament to\b|\bindelible mark\b|\bevolving landscape\b|\bpivotal (?:role|moment)\b|\bset(?:s|ting)? the stage for\b|\bkey turning point\b|\breflects? (?:a |the )?broader\b|\b(?:has|have) shaped (?:the )?(?:conversations?|discussions?|debates?) (?:about|around|on)\b)'
+tokens:
+  - (?:is|stands as|serves as) a testament to
+  - indelible mark
+  - evolving landscape
+  - pivotal (?:role|moment)
+  - set(?:s|ting)? the stage for
+  - key turning point
+  - reflects? (?:a |the )?broader
+  - (?:has|have) shaped (?:the )?(?:conversations?|discussions?|debates?) (?:about|around|on)

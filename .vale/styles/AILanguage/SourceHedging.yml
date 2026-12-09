@@ -9,5 +9,8 @@ message: "Avoid a disclaimer about source availability ('%s'). Cite the source, 
 level: warning
 link: https://en.wikipedia.org/wiki/WP:AIDISCLAIMER
 ignorecase: true
-raw:
-  - '(?:(?:\bnot|n[''’]t) (?:widely|extensively) (?:documented|disclosed)\b|\bbased on (?:the )?available information\b|\bin the (?:provided|available) (?:sources|search results)\b|\bdoes(?:n[''’]t| not) (?:by itself |on its own )?establish (?:that|whether)\b)'
+tokens:
+  - '(?:not|\w+n[''’]t) (?:widely|extensively) (?:documented|disclosed)'
+  - based on (?:the )?available information
+  - in the (?:provided|available) (?:sources|search results)
+  - 'does(?:n[''’]t| not) (?:by itself |on its own )?establish (?:that|whether)'
