@@ -1,5 +1,5 @@
-# Vale concatenates `raw` entries into one pattern, so each alternative
-# after the first starts with `|`.
+# NOTE: Vale concatenates multiple `raw` entries into one pattern.
+# Keep every alternative inside a single entry.
 # `not only ... but also` is not listed. Human-written Red Hat documentation
 # uses it for precise requirements, for example "you must specify not only the
 # new thumbprint, but also the current thumbprints".
@@ -12,7 +12,4 @@ level: warning
 link: https://en.wikipedia.org/wiki/WP:AIPARALLEL
 ignorecase: true
 raw:
-  - '(?:\bnot (?:just|merely|simply)\b[^.!?;]{1,80}?,?\s+but(?: also)?\b'
-  - '|\b(?:this|it) is(?:n[''’]?t| not) about\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is) about\b'
-  - '|\bmore than (?:just|simply|merely)\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is)\b'
-  - '|\b(?:is|are|does|do)(?:n[''’]t| not) (?:just|merely|simply)\b[^.!?;]{1,80}?(?:[;—–]|--)\W{0,3}(?:it|they|this)\b)'
+  - '(?:\bnot (?:just|merely|simply)\b[^.!?;]{1,80}?,?\s+but(?: also)?\b|\b(?:this|it) is(?:n[''’]?t| not) about\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is) about\b|\bmore than (?:just|simply|merely)\b[^.!?;]{1,60}[,;]\s*(?:it|this)(?:[''’]s| is)\b|\b(?:is|are|does|do)(?:n[''’]t| not) (?:just|merely|simply)\b[^.!?;]{1,80}?(?:[;—–]|--)\W{0,3}(?:it|they|this)\b)'
